@@ -20,13 +20,15 @@ We propose the use of reinforcement learning as a model of behavior for a ration
 * (Group 2) Markov Chain Monte Carlo, resampling methods, and optimization
 
 ## Project Plan
-1. Start Thursday, March 29th
-2. Build experiments 1-5 by Saturday, April 7th
-3. Finish Part 2 Project Proposal by Sunday, April 8th
-4. Finish by Sunday, April 15th
-5. Presentation is on Wednesday, April 18th
-6. Finish written project report by Sunday, April 29th
-7. Written project report due Wednesday, May 4th
+**Meeting Time**: Mondays 5-7pm - 4/2, 4/9, & 4/16
+
+1. Thursday, March 29th - Start
+2. Saturday, April 7th - Build experiments 1-5
+3. Sunday, April 8th - Finish Part 2 Project Proposal
+4. Sunday, April 15th - Finish
+5. Wednesday, April 18th - Present
+6. Sunday, April 29th - Finish written project report
+7. Wednesday, May 4th - Written project report deadline
 
 **Implementation Assignments**
 
@@ -36,7 +38,3 @@ We propose the use of reinforcement learning as a model of behavior for a ration
 * Experiment 3: 
 * Experiment 4: 
 * Experiment 5: 
-
-**Meeting Time**
-
-Mondays 5-7pm - 4/2, 4/9, & 4/16

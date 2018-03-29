@@ -1,1 +1,1 @@
-Welcome to the AEPIPSOCE wiki!
+Welcome to the WarGames wiki!

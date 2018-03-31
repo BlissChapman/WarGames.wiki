@@ -34,7 +34,7 @@ We propose the use of reinforcement learning as a model of behavior for a ration
 
 * Experiment 0 (Demo): Bliss Chapman
 * Experiment 1: Varsha Subrahmanyam
-* Experiment 2: 
+* Experiment 2: Karen Zhang
 * Experiment 3: 
 * Experiment 4: 
-* Experiment 5: 
+* Experiment 5: Hongru Yang

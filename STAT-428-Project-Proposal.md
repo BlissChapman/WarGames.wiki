@@ -8,10 +8,6 @@
 ## Goal
 To understand how the economics of an environment influence the emergence of cooperation and conflict in multi-agent, multi-goal interaction.
 
-Why?
-1) A system is called _degenerate_ when it reaches a state where it's impossible for agents to achieve the optimal outcome. Understanding the conditions in which a system degenerates allows us to optimize the processes that develop human systems.
-2) Understanding the nature of cooperation and conflict through the study of mechanical information processing systems (i.e. computers) yields insights into the beginnings of human society and builds a foundation for analysis of extraterrestrial life.
-
 ## Problem Formulation
 We propose the use of reinforcement learning as a model of behavior for a rational agent operating in a partially observed environment. Note that the environment often includes other agents. We then vary the properties of the environment and agent models and study the resulting interaction through statistical simulation.
 

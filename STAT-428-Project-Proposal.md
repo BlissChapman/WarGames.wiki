@@ -28,7 +28,7 @@ We propose the use of reinforcement learning as a model of behavior for a ration
 1. Thursday, March 29th - Start
 2. Saturday, April 7th - Build experiments 1-5
 3. Sunday, April 8th - Finish Part 2 Project Proposal
-4. Sunday, April 15th - Finish
+4. Sunday, April 15th - Finish experiments 1-5
 5. Wednesday, April 18th - Present
 6. Sunday, April 29th - Finish written project report
 7. Wednesday, May 4th - Written project report deadline

@@ -20,7 +20,7 @@ We propose the use of reinforcement learning as a model of behavior for a ration
 
 ### Applied Statistical Methods
 * (Group 1) Monte Carlo tree search
-* (Group 2) Markov Chain Monte Carlo, and Optimization
+* (Group 2) Markov Chain Monte Carlo and Optimization
 
 ## Project Plan
 **Meeting Time**: Mondays 5-7pm - 4/2, 4/9, & 4/16
